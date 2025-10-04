@@ -1,0 +1,61 @@
+<!doctype html>
+
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MQM Nümunə — SAMPLE</title>
+  <style>
+    body{font-family: Arial, sans-serif; background:#f3f4f6; margin:0; padding:20px;}
+    .container{max-width:800px;margin:40px auto;background:#fff;padding:24px;border-radius:12px;box-shadow:0 8px 26px rgba(16,24,40,0.06);}
+    .header{display:flex;justify-content:space-between;align-items:center;gap:12px;}
+    .badge{background:#e11d48;color:#fff;padding:6px 12px;border-radius:8px;font-weight:700;letter-spacing:.5px;font-size:14px}
+    h1{margin:0;font-size:20px;color:#0f172a}
+    .meta{color:#475569;font-size:13px}
+    .score{font-size:56px;font-weight:800;margin:20px 0;color:#0b84ff}
+    .subjects{margin-top:12px;border-top:1px solid #e5e7eb;}
+    .subject-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e5e7eb;}
+    .subject-name{color:#0f172a;font-weight:600}
+    .subject-val{color:#0f172a;font-weight:700}
+    .notice{margin-top:18px;padding:12px;border-radius:8px;background:#fff7ed;color:#92400e;border:1px dashed #f59e0b;font-size:14px}
+    .watermark{position:fixed;right:12px;bottom:12px;opacity:0.12;font-size:26px;font-weight:800;transform:rotate(-18deg);pointer-events:none}
+    footer{margin-top:16px;color:#64748b;font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <div class="meta">Ad:</div>
+        <h1>Nahid Əliyev</h1>
+        <div class="meta">İmtahan: Buraxılış fənləri üzrə (X‑XI) Sınaq imtahanı №3 — 2024‑12‑30</div>
+      </div>
+      <div class="badge">NÜMUNƏ — REAL DEYİL</div>
+    </div><div class="score">213 / 300</div>
+
+<div class="subjects">
+  <div class="subject-row">
+    <div class="subject-name">Azərbaycan dili — Doğru: 35 Yanlış: 15</div>
+    <div class="subject-val">78</div>
+  </div>
+  <div class="subject-row">
+    <div class="subject-name">Riyaziyyat — Doğru: 40 Yanlış: 10</div>
+    <div class="subject-val">69</div>
+  </div>
+  <div class="subject-row">
+    <div class="subject-name">Rus dili — Doğru: 37 Yanlış: 13</div>
+    <div class="subject-val">66</div>
+  </div>
+</div>
+
+<div class="notice">
+  Diqqət: Bu səhifə **NÜMUNƏ / SAMPLE** məqsədilə yaradılıb. Rəsmi nəticə üçün <strong>kabinet.mqm.az</strong>-a baxın. Bu fayl rəsmi sənəd deyil.
+</div>
+
+<footer>
+  Hazırlayan: sən, məqsəd: demo / paylaşım üçün. Heç kimə rəsmi sənəd kimi göstərmə.
+</footer>
+
+  </div>  <div class="watermark">SAMPLE — NOT REAL</div>
+</body>
+</html>
